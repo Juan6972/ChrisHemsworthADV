@@ -593,23 +593,27 @@
     <!-- End of Taboola Pixel Code -->
     <style>
       .community-preview[hidden] { display: none; }
-      .community-preview { margin: 38px 0 24px; padding: 22px 0 0; border-top: 2px solid #d6e1de; font: 15px/1.55 Arial,sans-serif; }
-      .community-preview .community-heading { margin: 0 0 5px; font: 700 24px/1.2 Arial,sans-serif; color: #173b49; }
-      .article .community-notice { margin: 10px 0 20px; padding: 12px 14px; border-left: 3px solid #b78a43; background: #faf6ea; color: #614c22; font: 14px/1.45 Arial,sans-serif; }
-      .community-list { display: grid; gap: 12px; list-style: none; margin: 0; padding: 0; }
-      .community-entry { display: grid; grid-template-columns: 46px minmax(0,1fr); align-items: start; gap: 12px; padding: 13px 15px; border: 1px solid #e0e8e5; border-radius: 9px; background: #f7faf9; }
-      .community-entry.community-reply { margin-left: 46px; border-left: 3px solid #90b8ae; background: #fff; }
-      .community-avatar { display: block; width: 46px; height: 46px; border-radius: 50%; object-fit: cover; background: #dcebe5; }
-      .community-initials { display: grid; place-items: center; color: #245c53; font-weight: 700; font-size: 15px; }
-      .community-message strong { color: #135d57; font: 700 15px/1.4 Arial,sans-serif; }
-      .article .community-message p { margin: 4px 0 0; font: 15px/1.55 Arial,sans-serif; color: #202124; overflow-wrap: anywhere; }
-      .community-more { margin-top: 14px; }
-      .community-more summary { cursor: pointer; color: #135d57; border: 1px solid #b7ccc6; border-radius: 6px; background: #f4f8f6; padding: 12px; font-weight: 700; text-align: center; }
-      .community-more[open] summary { margin-bottom: 12px; }
+      .community-preview { margin: 32px 0 24px; padding: 18px 0 0; border-top: 1px solid #e1e3e3; background: #fff; font: 15px/1.5 Arial,sans-serif; }
+      .community-preview .community-heading { margin: 0 0 7px; font: 700 16px/1.4 Arial,sans-serif; color: #202124; }
+      .article .community-notice { margin: 0 0 22px; color: #596366; font: 13px/1.5 Arial,sans-serif; }
+      .community-list { display: flex; flex-direction: column; gap: 20px; list-style: none; padding: 0; margin: 0; }
+      .community-list .community-entry { display: grid; grid-template-columns: 39px minmax(0,1fr); align-items: start; gap: 10px; padding: 0; margin: 0; background: transparent; border: 0; }
+      .community-list .community-entry.community-reply { margin-left: 46px; padding-left: 10px; border-left: 1px solid #e0e5e3; }
+      .community-avatar { display: block; width: 39px; height: 39px; border-radius: 50%; object-fit: cover; background: #e8edea; }
+      .community-initials { display: grid; place-items: center; color: #42645d; font-weight: 600; font-size: 13px; }
+      .community-message { min-width: 0; background: #f0f2f1; padding: 10px 13px 11px; border-radius: 5px 13px 13px 13px; }
+      .community-message strong { display: block; color: #245c53; font: 700 14px/1.4 Arial,sans-serif; }
+      .article .community-message p { margin: 3px 0 0; color: #202124; font: 15px/1.5 Arial,sans-serif; overflow-wrap: anywhere; }
+      .community-more { margin: 20px 0 0; }
+      .community-more summary { cursor: pointer; color: #245c53; border: 0; border-radius: 4px; background: #f0f2f1; padding: 10px 14px; font: 600 14px/1.4 Arial,sans-serif; text-align: center; }
+      .community-more[open] summary { margin-bottom: 20px; }
       @media(max-width:600px) {
-        .community-entry { padding: 12px 10px; grid-template-columns: 38px minmax(0,1fr); gap: 9px; }
-        .community-avatar { width: 38px; height: 38px; }
-        .community-entry.community-reply { margin-left: 19px; }
+        .community-list { gap: 17px; }
+        .community-list .community-entry { grid-template-columns: 34px minmax(0,1fr); gap: 8px; }
+        .community-avatar { width: 34px; height: 34px; }
+        .community-list .community-entry.community-reply { margin-left: 26px; padding-left: 7px; }
+        .community-message { padding: 9px 11px; }
+        .article .community-message p { font-size: 14px; }
       }
     </style>
   </head>
