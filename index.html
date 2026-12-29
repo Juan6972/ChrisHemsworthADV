@@ -195,6 +195,40 @@
         background: #fff;
       }
 
+      .opening-pair {
+        display: grid;
+        grid-template-columns: 392fr 344fr;
+        gap: 5px;
+        aspect-ratio: 742 / 398;
+        overflow: hidden;
+      }
+
+      .editorial-image.wide .opening-photo {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        max-height: none;
+        object-fit: cover;
+        object-position: center 63%;
+      }
+
+      .opening-brain {
+        position: relative;
+        overflow: hidden;
+        min-width: 0;
+        min-height: 0;
+      }
+
+      .editorial-image.wide .opening-brain img {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 215.7%;
+        height: 100%;
+        max-height: none;
+        object-fit: fill;
+      }
+
       .editorial-image.square,.editorial-image.brain,.editorial-image.family,.editorial-image.guarantee {
         max-width: 520px;
         margin-left: auto;
@@ -550,7 +584,10 @@
         <aside class="note"><strong>Nota de revisão</strong> Título de trabalho: a percentagem de 10% ainda não foi fundamentada.</aside>
         <div class="dek">O ator que interpreta Thor descobriu, aos 39 anos, uma predisposição genética para Alzheimer. A partir daquele momento, a sua abordagem à saúde deixou de ser apenas sobre músculos e passou a ser sobre legado.</div>
         <figure class="editorial-image wide">
-          <img src="https://recallcare-v02-copy-integral-analise.juanribeiro2306.chatgpt.site/media/hemsworth-abertura.webp" alt="Montagem de Chris Hemsworth ao lado de imagens cerebrais ilustrativas" loading="lazy">
+          <div class="opening-pair">
+            <img class="opening-photo" src="media/hemsworth-outdoor.webp" alt="Chris Hemsworth junto a equipamento de treino ao ar livre" loading="lazy">
+            <div class="opening-brain"><img src="media/hemsworth-brain-reference.webp" alt="Imagens ilustrativas de exames cerebrais" loading="lazy"></div>
+          </div>
          
         </figure>
         <p>Em 2022, durante as gravações da série Limitless, da National Geographic, Chris Hemsworth recebeu uma notícia que redefiniu a forma como bilhões de pessoas olham para a saúde cognitiva.</p>
